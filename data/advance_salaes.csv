@@ -1,0 +1,11 @@
+order_id,customer_id,product,category,price,quantity,total_amount,date,region,payment_method
+1001,C001,Laptop,Electronics,50000,1,50000,2024-01-10,South,UPI
+1002,C002,Mobile,Electronics,20000,2,40000,2024-01-11,North,Credit Card
+1003,C003,Shirt,Clothing,1500,5,7500,2024-01-12,East,Cash
+1004,C004,Shoes,Footwear,3000,3,9000,2024-01-13,West,Debit Card
+1005,C005,Tablet,Electronics,25000,1,25000,2024-01-14,South,UPI
+1006,C006,Jeans,Clothing,2000,4,8000,2024-01-15,North,Credit Card
+1007,C007,Watch,Accessories,5000,2,10000,2024-01-16,East,Cash
+1008,C008,Bag,Accessories,2500,6,15000,2024-01-17,West,Debit Card
+1009,C009,Headphones,Electronics,3000,3,9000,2024-01-18,South,UPI
+1010,C010,Jacket,Clothing,3500,2,7000,2024-01-19,North,Credit Card

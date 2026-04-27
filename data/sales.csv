@@ -1,0 +1,11 @@
+product,category,price,quantity,date,region
+Laptop,Electronics,50000,2,2024-01-10,South
+Mobile,Electronics,20000,5,2024-01-12,North
+Shirt,Clothing,1500,10,2024-01-15,East
+Shoes,Footwear,3000,7,2024-01-18,West
+Tablet,Electronics,25000,3,2024-01-20,South
+Jeans,Clothing,2000,6,2024-01-22,North
+Watch,Accessories,5000,4,2024-01-25,East
+Bag,Accessories,2500,8,2024-01-28,West
+Headphones,Electronics,3000,9,2024-02-01,South
+Jacket,Clothing,3500,5,2024-02-05,North
